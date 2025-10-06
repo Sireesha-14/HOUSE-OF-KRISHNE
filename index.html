@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>House of Krishne - Traditional Handloom Sarees</title>
+
+  <!-- Traditional / Elegant Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cardo&family=Playfair+Display&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Reset & base */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Cardo', serif;
+      background-color: #fff8f0;
+      color: #5a2d0c;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+    }
+
+    /* Folk art border top */
+    .folk-border-top {
+      background: url('https://i.ibb.co/4VVY6dw/folk-border-top.svg') no-repeat center;
+      background-size: cover;
+      height: 60px;
+    }
+
+    /* Header + logo + title */
+    header {
+      position: relative;
+      text-align: center;
+      padding: 1.5rem 1rem 2rem;
+      border-bottom: 5px solid #a65e2e;
+    }
+    .logo-container {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+    .logo-container img {
+      height: 150px;
+      width: auto;
+      border-radius: 8px;
+      border: 2px solid #a65e2e;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin: 0.2rem 0;
+      color: #7a3e0e;
+      text-shadow: 1px 1px 2px #e7b365;
+    }
+    header p.tagline {
+      font-style: italic;
+      font-size: 1.2rem;
+      color: #a56936;
+      letter-spacing: 0.1em;
+      margin: 0;
+    }
+
+    /* Founder Section */
+    .founder {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 2rem;
+      margin: 2.5rem 0;
+      padding-left: 1rem;
+      border-left: 5px solid #a65e2e;
+      background-color: #fff4e6;
+      box-shadow: inset 0 0 8px #e3c2a5;
+      border-radius: 12px;
+    }
+    .founder img {
+      max-width: 250px;
+      border-radius: 15px;
+      border: 4px solid #a65e2e;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .founder-details {
+      flex: 1;
+    }
+    .founder-details h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #7a3e0e;
+      margin: 0;
+    }
+    .founder-details p.quote {
+      font-style: italic;
+      color: #b36b24;
+      margin-top: 1rem;
+      font-size: 1.1rem;
+      border-left: 4px solid #a65e2e;
+      padding-left: 1rem;
+    }
+
+    /* Product Section */
+    section.products {
+      margin: 3rem 0;
+      text-align: center;
+    }
+    section.products h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: #7a3e0e;
+      margin-bottom: 1.2rem;
+      text-decoration: underline;
+    }
+    .product-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .product-card {
+      background: #fff4e6;
+      border-radius: 15px;
+      padding: 1rem;
+      width: 280px;
+      box-shadow: 2px 2px 6px #d9b67c;
+      border: 2px solid #a65e2e;
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 4px 4px 10px #bf8447;
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      height: 180px;
+      border: 3px solid #a65e2e;
+      margin-bottom: 1rem;
+    }
+    .product-card h3 {
+      font-family: 'Playfair Display', serif;
+      margin: 0.3rem 0;
+      color: #7a3e0e;
+    }
+    .product-card p {
+      font-size: 1rem;
+      color: #6a4a23;
+    }
+    .product-card .price {
+      font-weight: bold;
+      margin-top: 0.5rem;
+      color: #a65e2e;
+    }
+
+    /* Testimonials */
+    section.testimonials {
+      background: #fff4e6;
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 3rem 0;
+      box-shadow: inset 0 0 15px #d1a15c;
+    }
+    section.testimonials h2 {
+      font-family: 'Playfair Display', serif;
+      text-align: center;
+      color: #7a3e0e;
+      margin-bottom: 2rem;
+      font-size: 2.2rem;
+      border-bottom: 2px solid #a65e2e;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    .testimonial {
+      font-style: italic;
+      border-left: 4px solid #a65e2e;
+      margin: 1rem 0;
+      padding-left: 1rem;
+      color: #6a4a23;
+      font-size: 1.1rem;
+      position: relative;
+    }
+    .testimonial::before {
+      content: "“";
+      font-size: 3rem;
+      color: #a65e2e;
+      position: absolute;
+      left: -1rem;
+      top: -0.6rem;
+      font-family: 'Georgia', serif;
+    }
+    .testimonial span {
+      display: block;
+      margin-top: 0.7rem;
+      font-weight: bold;
+      color: #7a3e0e;
+      font-style: normal;
+    }
+
+    /* FAQ Section */
+    section.faq {
+      margin: 3rem 0;
+    }
+    section.faq h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: #7a3e0e;
+      text-align: center;
+      margin-bottom: 2rem;
+      border-bottom: 2px solid #a65e2e;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    details {
+      background: #fff4e6;
+      padding: 1rem 1.5rem;
+      margin: 1rem 0;
+      border-radius: 10px;
+      border: 2px solid #a65e2e;
+      box-shadow: 1px 1px 8px #d9b67c;
+      cursor: pointer;
+    }
+    details summary {
+      font-weight: 700;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      outline: none;
+      color: #7a3e0e;
+    }
+    details p {
+      margin-top: 0.5rem;
+      font-size: 1rem;
+      color: #6a4a23;
+    }
+
+    /* Gallery */
+    section.gallery {
+      margin: 3rem 0;
+      text-align: center;
+    }
+    section.gallery h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: #7a3e0e;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid #a65e2e;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 12px;
+      border: 3px solid #a65e2e;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #d9b67c;
+    }
+
+    /* Enquiry form */
+    section.enquiry {
+      background: #fff4e6;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: inset 0 0 15px #d1a15c;
+      margin-bottom: 3rem;
+    }
+    section.enquiry h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: #7a3e0e;
+      text-align: center;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid #a65e2e;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      border: 2px solid #a65e2e;
+      font-size: 1rem;
+      font-family: 'Cardo', serif;
+      resize: vertical;
+    }
+    textarea {
+      min-height: 100px;
+    }
+    button {
+      background-color: #a65e2e;
+      color: #fff8f0;
+      border: none;
+      padding: 0.9rem;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-family: 'Playfair Display', serif;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #7a3e0e;
+    }
+
+    /* Contact Info */
+    section.contact-info {
+      background: #fff4e6;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 3rem;
+      box-shadow: inset 0 0 10px #d9b67c;
+    }
+    section.contact-info h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      text-align: center;
+      color: #7a3e0e;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #a65e2e;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      font-size: 1.1rem;
+      color: #5a2d0c;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    .contact-list li {
+      margin: 0.7rem 0;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem 1rem;
+      background-color: #a65e2e;
+      color: #fff8f0;
+      font-size: 0.9rem;
+      font-family: 'Cardo', serif;
+    }
+
+    /* Responsive adjustments */
+    @media(max-width: 700px) {
+      .founder {
+        flex-direction: column;
+        align-items: center;
+      }
+      .founder img {
+        max-width: 200px;
+      }
+      .product-list {
+        flex-direction: column;
+        align-items: center;
+      }
+      .logo-container {
+        position: static;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+      .logo-container img {
+        height: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top folk art border -->
+  <div class="folk-border-top" aria-hidden="true"></div>
+
+  <header>
+    <!-- Business Logo -->
+    <div class="logo-container">
+      <img src="logo.png" alt="House of Krishne Logo" />
+    </div>
+
+    <h1>House of Krishne</h1>
+    <p class="tagline">Where every drape tells a story.</p>
+  </header>
+
+  <main class="container">
+    <!-- Founder Section -->
+    <section class="founder" aria-label="Founder and Bio">
+      <img src="founder.jpg" alt="Dr. Lavanya S V - Founder & Curator" />
+      <div class="founder-details">
+        <h2>Dr. Lavanya S V – Founder & Curator</h2>
+        <p>An Assistant Professor by profession and an entrepreneur by passion, Lavanya is deeply rooted in her love for Indian culture, tradition, and handloom artistry. With over a decade of teaching experience, she brings her values of authenticity, empathy, and empowerment into her brand, House of Krishne.</p>
+        <p class="quote">“A saree is not just a piece of clothing — it’s an emotion, a tradition, and a connection to one’s roots.”</p>
+      </div>
+    </section>
+
+    <!-- Story & Vision -->
+    <section aria-label="Business Story & Vision">
+      <h2>Our Story & Vision</h2>
+      <p><strong>House of Krishne</strong> was born from Lavanya’s love for sarees and her desire to preserve India’s handloom heritage. What started as a small passion project soon grew into a beautiful platform celebrating craftsmanship, comfort, and class.</p>
+      <p><strong>Vision:</strong> To celebrate India’s handloom heritage by making authentic, high-quality sarees accessible to every woman who values elegance and tradition.</p>
+      <p><strong>Mission:</strong> To empower handloom weavers, promote sustainable fashion, and bring timeless beauty to modern women through ethically curated sarees.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" aria-label="Product Collections">
+      <h2>Our Products</h2>
+      <div class="product-list">
+        <div class="product-card">
+          <img src="cotton.jpg" alt="Soft Handloom Cotton Saree">
+          <h3>Soft Handloom Cotton Saree</h3>
+          <p>Crafted from 100% pure handloom cotton — lightweight, breathable, and elegant.</p>
+          <p class="price">₹1,500 – ₹3,500</p>
+        </div>
+        <div class="product-card">
+          <img src="linen.jpg" alt="Pure Linen Handloom Saree">
+          <h3>Pure Linen Handloom Saree</h3>
+          <p>Luxurious texture, graceful drape — ideal for festive and formal occasions.</p>
+          <p class="price">₹1,500 – ₹4,500</p>
+        </div>
+        <div class="product-card">
+          <img src="blockprint.jpg" alt="Hand Block Print Saree">
+          <h3>Hand Block Print Saree</h3>
+          <p>Masterpiece sarees hand printed by artisans using natural dyes.</p>
+          <p class="price">₹1,000 – ₹3,000</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" aria-label="Customer Testimonials">
+      <h2>What Our Customers Say</h2>
+      <div class="testimonial">
+        “I absolutely loved the cotton saree I bought from House of Krishne. It’s soft, elegant, and perfect for daily wear.”
+        <span>— Shushma, Bengaluru</span>
+      </div>
+      <div class="testimonial">
+        “The hand block print saree was so beautiful and unique. I got so many compliments at work!”
+        <span>— Shilpa, Mysuru</span>
+      </div>
+      <div class="testimonial">
+        “Affordable prices and great quality. I can feel the love and authenticity in every saree!”
+        <span>— Shubha</span>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" aria-label="FAQ">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Are your sarees handwoven or machine-made?</summary>
+        <p>All our sarees are 100% handwoven by skilled artisans, preserving traditional handloom techniques.</p>
+      </details>
+      <details>
+        <summary>How do I care for handloom sarees?</summary>
+        <p>Recommend gentle hand wash with mild detergent or dry cleaning. Avoid harsh soaps.</p>
+      </details>
+      <details>
+        <summary>Do you ship across India?</summary>
+        <p>Yes, we ship to all states via trusted courier partners.</p>
+      </details>
+      <details>
+        <summary>Can I customize my order?</summary>
+        <p>Yes — please reach out via WhatsApp or Instagram for customized designs and requests.</p>
+      </details>
+    </section>
+
+    <!-- Gallery / Lookbook -->
+    <section class="gallery" aria-label="Gallery">
+      <h2>Gallery / Lookbook</h2>
+      <div class="gallery-grid">
+        <img src="cotton.jpg" alt="Cotton Saree">
+        <img src="linen.jpg" alt="Linen Saree">
+        <img src="blockprint.jpg" alt="Block Print Saree">
+        <img src="cotton1.jpg" alt="Styled Cotton Saree">
+        <img src="linen2.jpg" alt="Styled Linen Saree">
+        <img src="cotton3.jpg" alt="Styled Cotton Saree">
+        <img src="cotton4.jpg" alt="Styled Cotton Saree">
+        <img src="cotton5.jpg" alt="Styled Cotton Saree">
+        <img src="cotton6.jpg" alt="Styled Cotton Saree">
+        <img src="cotton7.jpg" alt="Styled Cotton Saree">
+        <img src="cotton8.jpg" alt="Styled Cotton Saree">
+        <img src="cotton9.jpg" alt="Styled Cotton Saree">
+        <img src="cotton10.jpg" alt="Styled Cotton Saree">
+      </div>
+    </section>
+
+    <!-- Enquiry / Contact Form -->
+    <section class="enquiry" aria-label="Enquiry">
+      <h2>Send Us Your Enquiry</h2>
+      <form id="enquiryForm" onsubmit="handleSubmit(event)">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message / Order Enquiry" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMessage" style="text-align:center; color:green; font-weight:bold;"></p>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info" aria-label="Contact Information">
+      <h2>Contact & Ordering Info</h2>
+      <ul class="contact-list">
+        <li><strong>Phone:</strong> +91 88848 50616</li>
+        <li><strong>WhatsApp:</strong> 96061 61185</li>
+        <li><strong>Instagram:</strong> <a href="https://instagram.com/house_of_krishne" target="_blank">@house_of_krishne</a></li>
+        <li><strong>YouTube:</strong> <a href="https://www.youtube.com/@HouseofKrishne" target="_blank">House of Krishne</a></li>
+        <li><strong>Address:</strong> Bengaluru, Karnataka (Online Boutique)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Bottom folk art border -->
+  <div class="folk-border-bottom" aria-hidden="true" style="
+    background: url('https://i.ibb.co/T13vQhZ/folk-border-bottom.svg') no-repeat center;
+    background-size: cover;
+    height: 60px;
+  "></div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 House of Krishne | Celebrating Indian Handloom Heritage
+  </footer>
+
+  <!-- Background flute music -->
+  <audio id="bgMusic" loop>
+    <source src="relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793 (online-audio-converter.com)" type="audio/mpeg" />
+    <!-- Fallback text -->
+    Your browser does not support the audio element.
+  </audio>
+
+  <button id="musicToggle" aria-label="Toggle background music" style="
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #a65e2e;
+    color: #fff8f0;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 50px;
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 1px 1px 5px #7a3e0e;
+  ">Play Music 🎵</button>
+
+  <script>
+    // Enquiry form submission (simulated)
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      form.reset();
+      document.getElementById('formMessage').textContent = "Thank you for your enquiry! We'll get back to you soon.";
+    }
+
+    // Music toggle
+    const bgMusic = document.getElementById('bgMusic');
+    const musicToggle = document.getElementById('musicToggle');
+
+    musicToggle.addEventListener('click', () => {
+      if (bgMusic.paused) {
+        bgMusic.play();
+        musicToggle.textContent = 'Pause Music ⏸️';
+      } else {
+        bgMusic.pause();
+        musicToggle.textContent = 'Play Music 🎵';
+      }
+    });
+
+    // Set soft volume
+    bgMusic.volume = 0.15;
+  </script>
+
+</body>
+</html>
